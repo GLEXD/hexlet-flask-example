@@ -1,0 +1,11 @@
+*.egg-info
+__pycache__/
+dist/
+*.pyc
+.venv/
+.pytest_cache/
+.vscode/
+.idea/
+project-venv/
+venv/
+flaskenv/
